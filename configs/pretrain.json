@@ -1,0 +1,23 @@
+{
+  "model": "configs/model_100m.json",
+  "data": "data/pretrain",
+  "tokenizer": "artifacts/tokenizer.json",
+  "out_dir": "runs/pretrain",
+  "steps": 61036,
+  "batch_size": 8,
+  "grad_accum": 8,
+  "seq_len": 1024,
+  "lr": 0.0006,
+  "min_lr_ratio": 0.1,
+  "warmup_steps": 1000,
+  "weight_decay": 0.1,
+  "grad_clip": 1.0,
+  "eval_interval": 500,
+  "eval_batches": 20,
+  "save_interval": 500,
+  "log_interval": 10,
+  "precision": "bf16",
+  "compile": false,
+  "gradient_checkpointing": false,
+  "seed": 42
+}

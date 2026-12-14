@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 376" role="img" aria-labelledby="title desc">
+  <title id="title">Raspberry Pi 5 throughput including prompt processing</title>
+  <desc id="desc">Aggregate tokens per second for one and four simultaneous prompts. The highest throughput in both cases came from one CPU thread. The full table is in benchmarks/pi5-native.csv.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #eef5ff; }
+    .title { font-size: 24px; font-weight: 650; }
+    .small { font-size: 15px; fill: #b4c5dc; }
+    .value { font-size: 17px; font-weight: 650; font-variant-numeric: tabular-nums; }
+    .label { font-size: 18px; font-weight: 550; }
+  </style>
+  <rect width="900" height="376" rx="14" fill="#101d30"/>
+  <text x="32" y="42" class="title">Raspberry Pi 5</text>
+  <text x="32" y="69" class="small">Aggregate tokens/s including prefill</text>
+  <rect x="480" y="38" width="14" height="14" rx="3" fill="#89baff"/>
+  <text x="503" y="51" class="label">One prompt</text>
+  <rect x="646" y="38" width="14" height="14" rx="3" fill="#50dec2"/>
+  <text x="669" y="51" class="label">Four prompts</text>
+  <path d="M158 90v236" stroke="#33465e"/>
+  <text x="158" y="352" text-anchor="middle" class="small">0</text>
+  <path d="M290 90v236" stroke="#33465e"/>
+  <text x="290" y="352" text-anchor="middle" class="small">50</text>
+  <path d="M422 90v236" stroke="#33465e"/>
+  <text x="422" y="352" text-anchor="middle" class="small">100</text>
+  <path d="M554 90v236" stroke="#33465e"/>
+  <text x="554" y="352" text-anchor="middle" class="small">150</text>
+  <path d="M686 90v236" stroke="#33465e"/>
+  <text x="686" y="352" text-anchor="middle" class="small">200</text>
+  <path d="M818 90v236" stroke="#33465e"/>
+  <text x="818" y="352" text-anchor="middle" class="small">250</text>
+  <g transform="translate(0 104)">
+    <text x="33" y="32" class="label">1 thread</text>
+    <rect x="158" y="0" width="289.21" height="20" rx="3" fill="#89baff"/>
+    <text x="458.21" y="16" class="value">109.55</text>
+    <rect x="158" y="28" width="622.01" height="20" rx="3" fill="#50dec2"/>
+    <text x="791.01" y="44" class="value">235.61</text>
+  </g>
+  <g transform="translate(0 184)">
+    <text x="33" y="32" class="label">2 threads</text>
+    <rect x="158" y="0" width="267.35" height="20" rx="3" fill="#89baff"/>
+    <text x="436.35" y="16" class="value">101.27</text>
+    <rect x="158" y="28" width="588.64" height="20" rx="3" fill="#50dec2"/>
+    <text x="757.64" y="44" class="value">222.97</text>
+  </g>
+  <g transform="translate(0 264)">
+    <text x="33" y="32" class="label">4 threads</text>
+    <rect x="158" y="0" width="222.00" height="20" rx="3" fill="#89baff"/>
+    <text x="391.00" y="16" class="value">84.09</text>
+    <rect x="158" y="28" width="491.62" height="20" rx="3" fill="#50dec2"/>
+    <text x="660.62" y="44" class="value">186.22</text>
+  </g>
+</svg>

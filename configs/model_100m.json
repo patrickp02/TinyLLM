@@ -1,0 +1,11 @@
+{
+  "vocab_size": 16384,
+  "dim": 640,
+  "n_layers": 20,
+  "n_heads": 10,
+  "n_kv_heads": 2,
+  "hidden_dim": 1792,
+  "max_seq_len": 1024,
+  "rope_theta": 10000.0,
+  "norm_eps": 0.00001
+}

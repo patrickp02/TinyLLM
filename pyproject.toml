@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinyllm"
+version = "0.1.0"
+description = "A from-scratch 99M parameter conversational transformer"
+requires-python = ">=3.11,<3.15"
+dependencies = ["torch>=2.6,<3", "numpy>=1.26,<3", "tokenizers>=0.21,<1"]
+
+[project.optional-dependencies]
+data = ["datasets>=3.3,<6"]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+include = ["tinyllm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

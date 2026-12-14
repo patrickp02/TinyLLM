@@ -1,0 +1,6 @@
+{
+  "sources": [
+    {"path": "HuggingFaceTB/smollm-corpus", "name": "fineweb-edu-dedup", "split": "train", "weight": 0.6, "revision": "3ba9d605774198c5868892d7a8deda78031a781f"},
+    {"path": "HuggingFaceTB/smollm-corpus", "name": "cosmopedia-v2", "split": "train", "weight": 0.4, "revision": "3ba9d605774198c5868892d7a8deda78031a781f"}
+  ]
+}
